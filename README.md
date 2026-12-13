@@ -28,8 +28,6 @@ nix run github:Hogeyama/playwright-cli-ja -- close
 }
 ```
 
-`inputs.nixpkgs.follows` は付けないことを勧めます。付けなければ Chromium とフォントの版が固定され、どのプロジェクトでも同じ描画になります。付ける場合は、`playwright cli` サブコマンドを持つ版の Playwright が nixpkgs に入っている必要があります（確認したのは 1.64.1 です）。
-
 ## フォント
 
 | CSS の指定 | 使われるフォント |
@@ -60,4 +58,4 @@ nix flake check
 
 ## ライセンス
 
-このリポジトリのファイルは MIT です。Chromium（Chrome for Testing）やフォントは含まず、ビルド時にそれぞれの配布元か Nix のキャッシュから取得します。それらには各々のライセンスが適用されます。ビルド結果を公開のバイナリキャッシュに置くと再配布になるので注意してください。
+このリポジトリのファイルは MIT です。Chromium（Chrome for Testing）やフォントは含まず、ビルド時にそれぞれの配布元か Nix のキャッシュから取得します。それらには各々のライセンスが適用されます。
