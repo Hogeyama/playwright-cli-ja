@@ -1,7 +1,7 @@
 {
   description = "playwright-cli bundled with Chromium and Japanese fonts";
 
-  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
+  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
 
   outputs = { self, nixpkgs }:
     let
